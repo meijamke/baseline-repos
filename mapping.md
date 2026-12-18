@@ -6,10 +6,10 @@
 
 | 你们的缺口 | 对应仓库 | 吸收点 |
 |---|---|---|
-| 缺一个"标准成本-质量路由器 baseline" | lm-sys/RouteLLM、ulab-uiuc/LLMRouter | 直接 pip/克隆当 baseline，画进你们帕累托图 |
+| 缺一个"标准成本-质量路由器 baseline" | lm-sys/RouteLLM、ulab-uiuc/LLMRouter、weave-os/router | 直接 pip/克隆当 baseline，画进你们帕累托图（weave-os/router 为 2026 新起的 Go 成本-质量路由器，6.5k） |
 | 缺"语义路由/决策层"的工程接口参照 | vllm-project/semantic-router、aurelio-labs/semantic-router | 借鉴"可编程决策层 + 路由信号抽象"的接口设计 |
 | 缺"成本/性能路由代理"的工程参照 | NVIDIA-NeMo/Switchyard、katanemo/plano | 借鉴 Rust 高性能代理 + 成本/性能权衡策略 |
-| 缺统一评测基准 | withmartian/routerbench（+论文 CodeRouteBench/LLMRouterBench） | 统一评测口径 |
+| 缺统一评测基准 | withmartian/routerbench、RouteWorks/RouterArena（+论文 CodeRouteBench/LLMRouterBench） | 统一评测口径（RouterArena 提供标准化数据集/指标/自动评测框架 + 在线榜单） |
 | 缺"多模型聚合"参照（你们 MoA 复合档） | togethercomputer/MoA | 对照你们的 M3.5 MoA 复合档 |
 | 网关类（LiteLLM/new-api/OmniRoute/9router 等） | — | 与你们目标不同，仅借鉴接口/fallback 工程，不做 |
 
