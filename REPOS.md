@@ -28,6 +28,7 @@
 | [katanemo/plano](https://github.com/katanemo/plano) | **7.2k** | AI 原生代理，smart LLM routing + observability |
 | [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | **6.7k** | agent 原生路由器 + USDC/x402 支付（网关/代理） |
 | [Continuum-AI-Corp/OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | **4.3k** | 自托管 LLM 路由器 + 托管安全网 |
+| [duolahypercho/codex-router](https://github.com/duolahypercho/codex-router) | **4.0k** | Codex 外部模型路由（Kimi OAuth/DeepSeek），含安全迁移与回滚 |
 | [fuxicodex/Fuxi](https://github.com/fuxicodex/Fuxi) | **3.1k** | cost-aware 路由 coding agent |
 | [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) | **2.5k** | Envoy Gateway 统一 AI 服务访问 |
 | [APIParkLab/APIPark](https://github.com/APIParkLab/APIPark) | **1.8k** | 云原生 AI&API 网关 |
@@ -55,5 +56,5 @@
 
 - HybridInfer 精确 star / 是否更名（已确认 GitHub 上 404）。
 - RLCascadeRouter、Hera、ConsRoute 是否有 GitHub 社区复现（随精读 agent 一并核查）。
-- 已检索但暂未单列的高星项：`duolahypercho/codex-router`(4.0k)、`edison7009/EchoBird`(3.6k)、`higress-group/HiRoute`(0.5k)、`NVIDIA-AI-Blueprints/llm-router`(0.4k)、`RouteWorks/RouterArena`(0.2k，路由评测框架/榜单)——多为桌面应用/工具/参考实现，与本仓「路由算法基线」目标不同，故不混编。
+- 已检索但暂未单列的高星项：`edison7009/EchoBird`(3.6k，AI 桌面应用)、`higress-group/HiRoute`(0.5k)、`NVIDIA-AI-Blueprints/llm-router`(0.4k)、`RouteWorks/RouterArena`(0.2k，路由评测框架/榜单)——多为桌面应用/工具/参考实现，与本仓「路由算法基线」目标不同，故不混编。（`duolahypercho/codex-router` 为 4.0k 路由代理，已归入 §B。）
 - 补充「edge-cloud / device-cloud / on-device routing」等更贴切关键词的专项检索（本轮已用 `llm router` 主查，端边云专项见论文检索关键词）。
