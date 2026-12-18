@@ -4,7 +4,8 @@
 
 ## 检索口径（关键词 + 方法）
 
-- **关键词**：`llm router`、`model routing`、`llm cascade`、`llm routing model router cascade`（GitHub Search API，sort=stars）。
+- **本轮已用关键词**（GitHub Search API，sort=stars）：`llm router`、`model routing`、`llm cascade`、`llm routing model router cascade`。
+- **建议补检索关键词**（本轮未系统覆盖，见 issue #3 审视）：`semantic router` / `semantic routing`、`edge routing` / `edge-cloud routing` / `device-cloud routing`、`on-device LLM` / `on-device routing`、`cascade` / `model cascade` / `cascade routing`、`mixture-of-agents` / `MoA`、`router benchmark` / `route benchmark`、`model router`。
 - **star 来源**：GitHub Search API（`sort=stars`）+ shields.io 徽章（`img.shields.io/github/stars/<owner>/<repo>.json`）。均已核实，见下表。
 - **时间口径**：重点 2026 活跃/创建；经典仓库（2024/2025）单列并标年份。
 - **网络失败**：指数退避重试 5 次，仍失败才标「待核实」，不编数。
