@@ -38,7 +38,7 @@
 
 - **网关 / 代理（含路由但非研究型路由算法，仅工程参考）**：LiteLLM、new-api、freellmapi、9router、OmniRoute、claude-code-router、haystack、opencodex、Portkey、plano、ClawRouter、OrcaRouter-Lite、codex-router、Fuxi、agent-router、APIPark（star 沿用 `survey.md` 2026-12-18 口径）——免费 provider 聚合 / 自动 fallback / 代理，与「路由算法基线」目标不同。
 - **论文配套代码（复现归 baseline-papers）**：`ulab-uiuc/GraphPlanner`（25★，license 无）、`xinyuangui2/pro-router`（0★）、`SimranKoul2026/HybridInfer`（GitHub 404）——2026 论文官方/配套实现，算法复现已另派，本仓不重复造轮子。
-- **eth-sri/cascade-routing**（22★，2026-12-21 核实，Python/Apache-2.0）：lead 点名但**不在 `REPOS.md`/`survey.md` 池**；cascade 范式已由 LLMRouter 覆盖；是否纳入下一轮 / 追加工单待 lead 决策。
+- **eth-sri/cascade-routing**（22★，2026-12-21 核实，Python/Apache-2.0）：lead 点名但**不在 `REPOS.md`/`survey.md` 高星池**；**本轮不纳入（lead 已确认）**：cascade 范式已由 LLMRouter 覆盖。
 
 ## 五、成本 / 延迟口径（AGENTS 红线 3 / 4）
 
