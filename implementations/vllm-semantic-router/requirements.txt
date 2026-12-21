@@ -1,0 +1,3 @@
+# Runtime dependency: pure Python standard library.
+# vllm-semantic-router baseline is offline-reproducible with no third-party
+# packages, no network, no paid API and no real device.
