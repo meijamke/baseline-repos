@@ -1,0 +1,5 @@
+# Optional local-model path: swap the offline hashing embedder for a cached
+# sentence-transformers / BERT checkpoint. After the first download the model is
+# cached locally and runs offline. Not required for the default offline embedder
+# or for the test suite.
+sentence-transformers>=2.7
