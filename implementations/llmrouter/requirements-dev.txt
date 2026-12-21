@@ -1,0 +1,2 @@
+# Test-only dependency.
+pytest>=7
