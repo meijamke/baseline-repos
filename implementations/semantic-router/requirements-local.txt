@@ -1,0 +1,4 @@
+# Optional local-model path (aurelio semantic-router's "[local]" dependency).
+# After the first download the model is cached locally and runs offline.
+# Not required for the default HashingEmbedder or for the test suite.
+sentence-transformers>=2.7

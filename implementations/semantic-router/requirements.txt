@@ -1,0 +1,2 @@
+# Runtime dependency (offline: no paid API, no real device, no network).
+numpy>=1.24
