@@ -27,6 +27,36 @@
   截断到 `[0, 0.999]`。示例紧凑（mean 高、方差小）的 route 阈值更高、更「难进」；示例分散的
   route 阈值更低、更「易进」。只有一条示例的 route 无法估自相似度，回退到 `score_threshold`。
 
+## Fidelity 依据（上游源码引用）
+
+本实现复刻上游核心路由算法的行为，非官方库本体。上游锁定提交（与本 README
+「上游最后提交 2026-12-08」一致）：
+
+- commit：`ec0bc63c5e295babf3bed6b627098b25fb6ef0d5`
+  （`chore: release 1.4.0 (#886)`，2026-12-08）
+- 仓库：https://github.com/aurelio-labs/semantic-router
+
+各决策路径的上游出处（行号相对上述提交）：
+
+| 本基线决策路径 | 上游源码文件 | 行号 |
+| --- | --- | --- |
+| 编码：query / 示例 utterance → 同一向量空间 | `semantic_router/routers/indexed.py` | `206-228`（utterance）、`428-452`（query） |
+| 评分：cosine 相似度 | `semantic_router/linear.py`（`similarity_matrix`） | `7-19` |
+| 评分：取 `top_k` 个最高分 | `semantic_router/linear.py`（`top_scores`） | `22-39` |
+| 评分：`aggregation`（`mean`/`max`/`sum`） | `semantic_router/routers/indexed.py`（`_AGG`） | `33-38`，应用 `394-397` |
+| 阈值优先级：调用级 → route 级 → 全局级 | `semantic_router/routers/base.py`（`_bar`/`_choose`） | `147-152`、`162-184` |
+| route 显式阈值字段 | `semantic_router/route.py`（`Route`） | `24-28` |
+| 输出：`RouteChoice` / `MatchedUtterance` | `semantic_router/schema.py` | `43-86` |
+
+命名对齐：上游在 v1-routers 重构（PR #717，2026-10-15 合入，合并提交 `dad02dea5e9d`）后，
+把 `SemanticRouter` / `score_threshold` / `Route.threshold` 分别更名 `IndexedRouter` /
+`confidence_threshold` / `Route.confidence_threshold`；本基线沿用重构前的命名与接口含义。
+
+动态阈值（`threshold = mean(两两 cosine) − dynamic_margin · std(两两 cosine)`，截断 `[0, 0.999]`，
+单条示例回退 `score_threshold`）对应重构前 0.x 版 `SemanticRouter._get_dynamic_threshold`；
+`dynamic_threshold` / `dynamic_margin` 在 v1-routers 重构中随旧 API 移除，锁定提交 `ec0bc63…`（1.4.0）
+已不含该路径（0.x 线止于 0.3.0，`_get_dynamic_threshold` 的 0.x 精确文件行号待核实）。
+
 ## 输入 / 输出契约
 
 - **输入**：`观测（query/utterance）` + `候选 endpoint（route：name + 若干示例 utterance + endpoint）`。
