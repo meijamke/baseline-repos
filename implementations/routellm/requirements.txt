@@ -1,0 +1,3 @@
+# Runtime dependency (offline: no paid API, no real device, no network).
+# Only numpy is required; everything else is stdlib.
+numpy>=1.24
