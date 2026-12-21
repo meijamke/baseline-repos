@@ -1,13 +1,13 @@
 # 模型路由算法 · GitHub 仓库基线
 
-> 用 git 单独管理「最近半年模型路由算法最多 star 的 GitHub 代码仓」调研结果。分门别类，不散乱。
+> 用 git 单独管理「2026 年 6 月至今（近半年）模型路由算法最多 star 的 GitHub 代码仓」调研结果。分门别类，不散乱。
 
 ## 检索口径（关键词 + 方法）
 
 - **本轮已用关键词**（GitHub Search API，sort=stars）：`llm router`、`model routing`、`llm cascade`、`llm routing model router cascade`。
 - **建议补检索关键词**（本轮未系统覆盖，见 issue #3 审视）：`semantic router` / `semantic routing`、`edge routing` / `edge-cloud routing` / `device-cloud routing`、`on-device LLM` / `on-device routing`、`cascade` / `model cascade` / `cascade routing`、`mixture-of-agents` / `MoA`、`router benchmark` / `route benchmark`、`model router`。
 - **star 来源**：GitHub Search API（`sort=stars`）+ shields.io 徽章（`img.shields.io/github/stars/<owner>/<repo>.json`）。均已核实，见下表。
-- **时间口径**：重点 2026 活跃/创建；经典仓库（2024/2025）单列并标年份。
+- **时间口径**：2026 年 6 月至今（近半年）；更早的经典仓库（2024/2025）单列并标年份。
 - **网络失败**：指数退避重试 5 次，仍失败才标「待核实」，不编数。
 
 ## 分类结论（先说结论）
