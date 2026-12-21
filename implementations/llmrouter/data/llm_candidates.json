@@ -1,0 +1,29 @@
+{
+  "qwen2.5-7b-instruct": {
+    "size": "7B",
+    "feature": "Small, cheap instruction model (device tier).",
+    "input_price": 0.2,
+    "output_price": 0.2,
+    "model": "qwen/qwen2.5-7b-instruct",
+    "service": "NVIDIA",
+    "api_endpoint": "https://integrate.api.nvidia.com/v1"
+  },
+  "llama-3.3-nemotron-super-49b-v1": {
+    "size": "49B",
+    "feature": "Mid-size high-accuracy model (edge tier).",
+    "input_price": 0.9,
+    "output_price": 0.9,
+    "model": "nvidia/llama-3.3-nemotron-super-49b-v1",
+    "service": "NVIDIA",
+    "api_endpoint": "https://integrate.api.nvidia.com/v1"
+  },
+  "llama3-70b-instruct": {
+    "size": "70B",
+    "feature": "Large, most capable model (cloud tier).",
+    "input_price": 0.9,
+    "output_price": 0.9,
+    "model": "meta/llama3-70b-instruct",
+    "service": "NVIDIA",
+    "api_endpoint": "https://integrate.api.nvidia.com/v1"
+  }
+}
