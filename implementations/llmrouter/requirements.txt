@@ -1,3 +1,0 @@
-# Runtime dependency: numpy is the only third-party package.
-# Offline: no paid API, no real device, no network access required.
-numpy>=1.24
