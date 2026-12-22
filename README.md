@@ -38,3 +38,4 @@
 | `vllm-semantic-router` | vllm-project/semantic-router | 42 passed |
 
 > 各目录 README 有上游 commit / 源码文件:行号引用与 fidelity 边界；离线参考实现（可注入接口 + 合成数据），非官方库本体。
+> **拓扑/定位（2026-12-22 修订）**：见 `SELECTION_RATIONALE.md`——P0 四库（RouteLLM / LLMRouter / weave-router / Switchyard）为质量-成本轴可比基线（纯云端或混合，需补测延迟；均非端边云/端端拓扑可比）；aurelio semantic-router / vLLM semantic-router 降 P1，仅语义/决策层范式借鉴。
