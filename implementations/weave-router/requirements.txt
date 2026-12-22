@@ -1,4 +1,0 @@
-# weave-router replica: pure Python standard library, no third-party runtime
-# dependencies and no network access required. Offline-runnable as-is.
-#
-# Test dependency (optional): pytest>=7.0  (see pyproject.toml [project.optional-dependencies].test)
